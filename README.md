@@ -1,4 +1,4 @@
-# GM SQ 1
+# My GM SQ 1
 A virtual syntheseizer with 3 oscillators and a modulation matrix
 
 
